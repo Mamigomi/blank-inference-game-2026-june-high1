@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#081224" />
+    <title>Blank Quest</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section id="loading-screen" class="screen status-screen">
+        <div class="brand-mark" aria-hidden="true">BQ</div>
+        <p class="eyebrow">ENGLISH BATTLE</p>
+        <h1>Blank Quest</h1>
+        <p id="loading-message">문제 데이터를 불러오는 중...</p>
+      </section>
+
+      <section id="error-screen" class="screen status-screen hidden" aria-live="assertive">
+        <div class="brand-mark error-mark" aria-hidden="true">!</div>
+        <p class="eyebrow">LOAD ERROR</p>
+        <h1>게임을 시작할 수 없습니다</h1>
+        <p id="error-message"></p>
+        <button id="retry-button" class="primary-button" type="button">다시 불러오기</button>
+      </section>
+
+      <section id="game-screen" class="screen hidden" aria-live="polite">
+        <header class="battle-header">
+          <div class="progress-block">
+            <span class="hud-label">STAGE</span>
+            <strong><span id="current-number">1</span> / <span id="total-number">21</span></strong>
+          </div>
+
+          <div id="timer-panel" class="timer-panel" role="timer" aria-label="남은 시간">
+            <span class="hud-label">TIME</span>
+            <strong id="timer">120</strong>
+          </div>
+
+          <div class="score-block">
+            <span class="hud-label">SCORE</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+
+        <div class="combo-row">
+          <span id="question-id" class="stage-chip">No. 18</span>
+          <span id="combo-display" class="combo-chip">COMBO 0</span>
+        </div>
+
+        <article class="question-card">
+          <p id="question-title" class="question-title">Blank Inference</p>
+          <p id="passage" class="passage"></p>
+        </article>
+
+        <div id="choices" class="choices" aria-label="선택지"></div>
+
+        <section id="feedback" class="feedback hidden" aria-live="assertive">
+          <div id="feedback-banner" class="feedback-banner"></div>
+          <div id="answer-panel" class="answer-panel hidden">
+            <p class="answer-heading">정답</p>
+            <p id="correct-answer" class="correct-answer"></p>
+            <p class="answer-heading">해설</p>
+            <p id="explanation" class="explanation"></p>
+          </div>
+          <button id="next-button" class="primary-button" type="button">다음 문제</button>
+        </section>
+
+        <div id="battle-effect" class="battle-effect" aria-hidden="true"></div>
+      </section>
+
+      <section id="result-screen" class="screen result-screen hidden">
+        <p class="eyebrow">QUEST COMPLETE</p>
+        <div id="grade" class="grade">S</div>
+        <h1>최종 결과</h1>
+
+        <div class="result-grid">
+          <div><span>총 문제</span><strong id="result-total">21</strong></div>
+          <div><span>정답</span><strong id="result-correct">0</strong></div>
+          <div><span>오답</span><strong id="result-wrong">0</strong></div>
+          <div><span>정답률</span><strong id="result-rate">0%</strong></div>
+          <div><span>최종 점수</span><strong id="result-score">0</strong></div>
+          <div><span>최고 콤보</span><strong id="result-combo">0</strong></div>
+        </div>
+
+        <button id="restart-button" class="primary-button" type="button">다시 시작</button>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

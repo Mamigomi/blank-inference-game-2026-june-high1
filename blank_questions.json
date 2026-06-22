@@ -1,0 +1,359 @@
+[
+  {
+    "id": "18",
+    "source_number": "18",
+    "title": "Blank Inference 18",
+    "passage": "Members of a table tennis club had been expecting to return at the beginning of April. During renovation, however, workers uncovered electrical faults that had not appeared in the original plan. Fixing them safely requires several additional weeks. The manager therefore informs members that __________. The new opening date is May 1, when the building should be ready for use without putting anyone at risk. Although the change may disappoint players eager to get back on the court, the notice asks for their patience and emphasizes that member safety must come before the original schedule.",
+    "blank_answer": "the reopening must be postponed for safety",
+    "choices": [
+      { "label": "A", "text": "the reopening must be postponed for safety" },
+      { "label": "B", "text": "the repair project should be canceled immediately" },
+      { "label": "C", "text": "members must practice at another center permanently" },
+      { "label": "D", "text": "the original opening date remains unchanged" },
+      { "label": "E", "text": "electrical repairs are unnecessary for the building" }
+    ],
+    "correct_label": "A",
+    "korean_explanation": "예상하지 못한 전기 문제로 공사가 길어졌고 안전을 위해 재개장일을 늦춘다는 안내문이다. 따라서 빈칸에는 재개장을 안전상의 이유로 연기해야 한다는 표현이 가장 적절하다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "19",
+    "source_number": "19",
+    "title": "Blank Inference 19",
+    "passage": "Four-year-old Cassie had imagined her first carnival as a place filled with bright lights, sweet treats, and wonderful surprises. At first, reality matched her dreams: music played, a magician performed, and she celebrated beside her family. Then the parade approached with enormous balloons towering above the crowd. To Cassie, they no longer looked cheerful; they seemed like frightening creatures moving directly toward her. At that moment, __________. Her heart raced, the cotton candy slipped from her hand, and she became completely still before rushing behind her mother for protection.",
+    "blank_answer": "her excitement suddenly gave way to fear",
+    "choices": [
+      { "label": "A", "text": "her curiosity encouraged her to join the parade" },
+      { "label": "B", "text": "her excitement suddenly gave way to fear" },
+      { "label": "C", "text": "her family decided to leave without her" },
+      { "label": "D", "text": "the magician invited her onto the stage" },
+      { "label": "E", "text": "the balloons became smaller and less noticeable" }
+    ],
+    "correct_label": "B",
+    "korean_explanation": "즐겁게 축제를 즐기던 Cassie가 거대한 풍선을 괴물처럼 느끼면서 얼어붙고 어머니 뒤로 숨는다. 즉 기대와 기쁨이 갑자기 두려움으로 바뀌는 감정의 전환이 핵심이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "20",
+    "source_number": "20",
+    "title": "Blank Inference 20",
+    "passage": "A speaker who wants to move an unfamiliar audience should not rely only on flawless logic. Listeners are more open to an argument after they feel that they know the person presenting it. This does not require a lengthy family history or a collection of private photographs. A brief memory, an honest description of a current emotion, or even a joke at one's own expense may be enough. Such details allow strangers to recognize something of themselves in the speaker. Effective persuasion, therefore, often begins when speakers __________. Personal openness creates trust on which later claims can stand.",
+    "blank_answer": "establish a human connection before persuading listeners",
+    "choices": [
+      { "label": "A", "text": "replace all evidence with emotional personal stories" },
+      { "label": "B", "text": "avoid revealing anything about their own lives" },
+      { "label": "C", "text": "establish a human connection before persuading listeners" },
+      { "label": "D", "text": "present their strongest conclusion at the beginning" },
+      { "label": "E", "text": "focus entirely on entertaining the audience" }
+    ],
+    "correct_label": "C",
+    "korean_explanation": "청중은 주장 자체보다 먼저 그 주장을 하는 사람과 유대감을 형성할 때 설득에 더 잘 반응한다. 짧은 개인적 경험이나 감정 공유는 설득 전에 인간적인 연결을 만드는 수단이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "21",
+    "source_number": "21",
+    "title": "Blank Inference 21",
+    "passage": "Human beings now possess extraordinary power over genes, culture, and the environment, while digital networks connect individual actions across the planet. Because today's decisions can shape lives far beyond our own lifetimes, responsibility should extend to people who have not yet been born. An Indigenous North American tradition asked leaders to consider how each choice might affect descendants many generations later. We likewise benefit from institutions and environments created by earlier people. To become worthy ancestors ourselves, we must __________. Our brief period of influence should preserve possibilities for future communities rather than consume what they will need.",
+    "blank_answer": "judge present choices by their long-term consequences",
+    "choices": [
+      { "label": "A", "text": "leave every major decision to future citizens" },
+      { "label": "B", "text": "value technological power above environmental responsibility" },
+      { "label": "C", "text": "focus primarily on benefits within our lifetimes" },
+      { "label": "D", "text": "judge present choices by their long-term consequences" },
+      { "label": "E", "text": "reject the traditions inherited from earlier generations" }
+    ],
+    "correct_label": "D",
+    "korean_explanation": "현재의 결정은 먼 미래 세대의 삶에까지 영향을 미치므로 장기적 결과를 고려해야 한다는 글이다. 좋은 조상이 되려면 현재 선택을 미래에 미칠 영향으로 판단해야 한다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "22",
+    "source_number": "22",
+    "title": "Blank Inference 22",
+    "passage": "Food preferences may feel permanent because they are influenced by childhood habits and biology. Yet the brain remains capable of adapting throughout life, so adults are not trapped by what they currently enjoy or dislike. Someone replacing white bread and rice with whole-grain foods may initially resist their stronger flavor and firmer texture. After enough experiences, however, those same qualities can become appealing. This flexibility benefits adventurous diners, but it matters even more to people trying to improve an unhealthy diet. The central lesson is that __________. Change requires willingness, but regular contact with new foods can gradually reshape taste.",
+    "blank_answer": "preferences can be retrained through repeated exposure",
+    "choices": [
+      { "label": "A", "text": "healthy foods naturally taste good to everyone" },
+      { "label": "B", "text": "childhood eating habits determine taste forever" },
+      { "label": "C", "text": "biology prevents adults from changing their diets" },
+      { "label": "D", "text": "unfamiliar textures should be avoided whenever possible" },
+      { "label": "E", "text": "preferences can be retrained through repeated exposure" }
+    ],
+    "correct_label": "E",
+    "korean_explanation": "뇌의 적응성 때문에 성인의 입맛도 바뀔 수 있으며, 새로운 음식에 반복적으로 노출되면 처음에는 낯선 맛과 식감도 선호하게 될 수 있다는 내용이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "23",
+    "source_number": "23",
+    "title": "Blank Inference 23",
+    "passage": "Researchers have examined conformity by asking young people to make judgments when the rest of a group appears to favor another answer. The results do not show equal vulnerability at every age. Agreement with peers tends to be strongest at roughly fourteen, when social approval carries exceptional weight. During the following years, however, teenagers become increasingly willing to reject the group's position and defend a personal view. By sixteen or seventeen, many can tolerate disagreement more confidently. These findings suggest that __________. Peer influence remains important, but developing adolescents gain psychological strength and a clearer ability to speak as individuals.",
+    "blank_answer": "resistance to group pressure grows with maturity",
+    "choices": [
+      { "label": "A", "text": "resistance to group pressure grows with maturity" },
+      { "label": "B", "text": "conformity increases steadily throughout the teenage years" },
+      { "label": "C", "text": "fourteen-year-olds rarely care about peer approval" },
+      { "label": "D", "text": "age has little effect on independent judgment" },
+      { "label": "E", "text": "older teenagers avoid expressing personal opinions" }
+    ],
+    "correct_label": "A",
+    "korean_explanation": "또래 집단에 동조하려는 경향은 약 14세에 가장 강하고 이후 감소한다. 성장하면서 집단의 의견에 반대하고 자신의 견해를 지키는 능력이 커진다는 결론이 적절하다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "24",
+    "source_number": "24",
+    "title": "Blank Inference 24",
+    "passage": "Trying to destroy an established habit is not always the best strategy. A more effective approach may be to connect a desired routine with something already tempting. In one study, participants could listen to an exciting audiobook only while exercising at a gym. Access to the story gave them an immediate reason to complete a workout they might otherwise postpone. The restricted group visited more frequently, and many later offered to pay to keep the arrangement. This method works because it allows people to __________. Pleasure from the existing attraction helps carry the effort required by the new behavior.",
+    "blank_answer": "link an enjoyable activity to a beneficial habit",
+    "choices": [
+      { "label": "A", "text": "remove every source of pleasure from exercise" },
+      { "label": "B", "text": "link an enjoyable activity to a beneficial habit" },
+      { "label": "C", "text": "depend entirely on discipline and delayed rewards" },
+      { "label": "D", "text": "replace physical exercise with audio entertainment" },
+      { "label": "E", "text": "build several difficult routines at the same time" }
+    ],
+    "correct_label": "B",
+    "korean_explanation": "하고 싶은 활동인 오디오북 듣기를 미루기 쉬운 운동과 결합해 운동 참여를 높인 사례이다. 즐거운 활동을 유익한 습관에 연결하는 ‘유혹 묶기’의 원리를 묻는다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "26",
+    "source_number": "26",
+    "title": "Blank Inference 26",
+    "passage": "Gary Graffman began piano lessons as a small child, trained at a leading music institute, and later performed internationally after receiving a major award. His career faced a severe challenge in the late 1970s when he could no longer control the fingers of his right hand. Rather than ending his work as a pianist, he reconsidered the assumption that performance required both hands. He concentrated on compositions written for the left hand and later returned to his former school as a professor, guiding gifted musicians. Graffman's response shows that he chose to __________, and his continuing devotion still encourages others.",
+    "blank_answer": "adapt his musical life instead of abandoning it",
+    "choices": [
+      { "label": "A", "text": "hide his physical difficulty from other musicians" },
+      { "label": "B", "text": "perform only the works he had learned earlier" },
+      { "label": "C", "text": "adapt his musical life instead of abandoning it" },
+      { "label": "D", "text": "leave performance in order to avoid teaching" },
+      { "label": "E", "text": "prove that every pianist must use both hands" }
+    ],
+    "correct_label": "C",
+    "korean_explanation": "오른손의 통제력을 잃었지만 음악을 포기하지 않고 왼손용 작품에 집중했으며 교육자로도 활동했다. 즉 음악 인생을 버리는 대신 상황에 맞게 변화시켰다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "29",
+    "source_number": "29",
+    "title": "Blank Inference 29",
+    "passage": "People understand complicated systems by forming simplified mental pictures of how they operate. Computer interfaces, for instance, display folders and icons even though no tiny paper folders actually exist inside the machine. The image helps users organize information and act effectively without knowing the technical structure beneath it. Still, such representations may also mislead us. A message that appears to sit on a laptop may actually be stored across distant servers. What looks like one unified object can be assembled from parts located around the world. Conceptual models are therefore best understood as __________, and they should not be confused with reality itself.",
+    "blank_answer": "useful simplifications rather than exact physical descriptions",
+    "choices": [
+      { "label": "A", "text": "complete accounts of hidden computer mechanisms" },
+      { "label": "B", "text": "unnecessary images that always confuse users" },
+      { "label": "C", "text": "physical objects contained inside digital devices" },
+      { "label": "D", "text": "useful simplifications rather than exact physical descriptions" },
+      { "label": "E", "text": "accurate maps showing every storage location" }
+    ],
+    "correct_label": "D",
+    "korean_explanation": "폴더나 아이콘 같은 개념 모형은 복잡한 작동 방식을 쉽게 이해하도록 돕지만 실제 물리 구조를 정확히 묘사하지는 않는다. 따라서 유용한 단순화라는 설명이 맞다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "30",
+    "source_number": "30",
+    "title": "Blank Inference 30",
+    "passage": "In many poorer regions, people walk long distances because cities cannot afford broad transportation networks. There, walking consumes scarce time and physical energy, reducing what people can devote to productive work. Wealthier Western societies view the same action quite differently. Walking is promoted as healthy, natural, and environmentally efficient, and citizens are encouraged to do more of it. The contrast becomes ironic when people drive to fitness centers and pay to walk on machines, although streets could provide both movement and transportation. These opposing attitudes reveal that __________. The activity is identical, but its burden or benefit changes with the surrounding resources and purposes.",
+    "blank_answer": "the meaning of walking depends on social conditions",
+    "choices": [
+      { "label": "A", "text": "walking is equally beneficial in every society" },
+      { "label": "B", "text": "treadmills solve transportation problems in poor cities" },
+      { "label": "C", "text": "wealthy nations have completely abandoned walking" },
+      { "label": "D", "text": "physical effort never affects economic productivity" },
+      { "label": "E", "text": "the meaning of walking depends on social conditions" }
+    ],
+    "correct_label": "E",
+    "korean_explanation": "개발도상 지역에서는 걷기가 불가피한 부담이지만 부유한 사회에서는 건강한 선택으로 평가된다. 같은 행동의 의미가 사회적 자원과 조건에 따라 달라진다는 대조가 핵심이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "31",
+    "source_number": "31",
+    "title": "Blank Inference 31",
+    "passage": "A playroom packed with every toy a child has ever received may appear generous, yet the abundance can create stress. Children facing too many objects often struggle to decide what to use, much as an adult may see a crowded closet and still feel there is nothing suitable to wear. Excess visual input and physical clutter interfere with focused play. Sorting, removing, and rotating toys make the remaining options easier to notice and appreciate. In other words, __________. A simpler room is more likely to invite imagination and purposeful activity than to leave a child frozen by endless possibilities.",
+    "blank_answer": "fewer visible toys can support better choices",
+    "choices": [
+      { "label": "A", "text": "fewer visible toys can support better choices" },
+      { "label": "B", "text": "children become creative only with expensive toys" },
+      { "label": "C", "text": "every old toy should remain permanently available" },
+      { "label": "D", "text": "crowded spaces encourage longer periods of concentration" },
+      { "label": "E", "text": "adults should choose all games for children" }
+    ],
+    "correct_label": "A",
+    "korean_explanation": "장난감이 지나치게 많으면 아이가 압도되어 선택하기 어려워진다. 장난감을 정리하고 보이는 수를 줄이면 선택과 집중, 상상 놀이에 도움이 된다는 내용이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "32",
+    "source_number": "32",
+    "title": "Blank Inference 32",
+    "passage": "Recognizing material during review can make learners feel that they fully understand it. That confidence may disappear when they must produce the idea without notes or use it in a new situation. Passive rereading therefore creates a misleading sense of mastery. One strong remedy is to prepare an explanation for someone else, whether the audience is a classmate or merely imaginary. Teaching forces the learner to retrieve key points, arrange them logically, and make unclear connections explicit. It also reveals exactly where understanding breaks down. Thus, __________. Taking the role of an instructor turns vague familiarity into knowledge that can be recalled and applied.",
+    "blank_answer": "explaining ideas exposes gaps hidden by familiarity",
+    "choices": [
+      { "label": "A", "text": "recognition proves that learning is already complete" },
+      { "label": "B", "text": "explaining ideas exposes gaps hidden by familiarity" },
+      { "label": "C", "text": "passive review develops the deepest possible understanding" },
+      { "label": "D", "text": "students should teach only after becoming experts" },
+      { "label": "E", "text": "organized explanations reduce the need for recall" }
+    ],
+    "correct_label": "B",
+    "korean_explanation": "익숙하게 알아보는 것을 완전한 이해로 착각할 수 있지만, 남에게 설명하려 하면 기억을 인출하고 논리를 구성해야 하므로 숨어 있던 이해의 빈틈이 드러난다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "33",
+    "source_number": "33",
+    "title": "Blank Inference 33",
+    "passage": "Early Sumerian record keepers once represented five fish by drawing five separate fish. A major intellectual change occurred when they began placing one symbol for fish beside another mark meaning five. The quantity mark could then remain unchanged while the object symbol was replaced by a cow, a container of oil, or anything else being counted. This allowed the idea of five to exist independently of any particular item. Their innovation was to __________. Although modern people take abstract numbers for granted, this separation gave ancient societies a remarkably powerful tool for recording, comparing, and reasoning about many different kinds of goods.",
+    "blank_answer": "separate numerical quantity from the objects counted",
+    "choices": [
+      { "label": "A", "text": "replace written records with spoken descriptions" },
+      { "label": "B", "text": "draw every object as realistically as possible" },
+      { "label": "C", "text": "separate numerical quantity from the objects counted" },
+      { "label": "D", "text": "use different number symbols for every product" },
+      { "label": "E", "text": "limit counting to fish and farm animals" }
+    ],
+    "correct_label": "C",
+    "korean_explanation": "처음에는 물고기 다섯 마리를 물고기 그림 다섯 개로 나타냈지만, 이후 수량 5와 물고기라는 대상을 별도 기호로 표현했다. 수를 세는 대상에서 수량 개념을 분리한 것이 핵심이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "34",
+    "source_number": "34",
+    "title": "Blank Inference 34",
+    "passage": "Children in an experiment watched people demonstrate how to open a puzzle container. Group membership was indicated only by wristband color, yet it strongly shaped imitation. The children disliked members of their own group who acted selfishly, sometimes preferring kind outsiders as people. Nevertheless, when copying the procedure, they still followed the unpleasant insider more closely than the helpful outsider. Their behavior cannot be explained simply as choosing the most likable person or the fastest technique. Instead, it suggests that __________. Learners often seek the method regarded as proper within their community, even when its model is personally unappealing.",
+    "blank_answer": "copying expresses loyalty to group conventions",
+    "choices": [
+      { "label": "A", "text": "children imitate only people they personally admire" },
+      { "label": "B", "text": "efficient methods always defeat social influence" },
+      { "label": "C", "text": "kind outsiders automatically become group members" },
+      { "label": "D", "text": "copying expresses loyalty to group conventions" },
+      { "label": "E", "text": "wristband colors prevent children from learning" }
+    ],
+    "correct_label": "D",
+    "korean_explanation": "아이들은 반사회적인 내집단 구성원을 싫어하면서도 그 사람의 방식을 외집단 구성원보다 더 충실히 따라 했다. 모방이 개인적 호감보다 집단 규범을 따르려는 성향을 보여 준다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "35",
+    "source_number": "35",
+    "title": "Blank Inference 35",
+    "passage": "Set-point theory proposes that by adulthood the body has established a relatively stable number of fat cells. People who carried more weight while young may develop more of these cells. Later weight changes mostly alter how full each cell becomes rather than eliminating the cells themselves. When fat cells shrink below their preferred level, they send the brain a warning that more food is needed. The force of that message differs among individuals and can be stronger when both cell number and set point are high. Consequently, some dieters face __________, making weight loss more difficult than a simple decision to eat less.",
+    "blank_answer": "strong biological signals encouraging them to eat",
+    "choices": [
+      { "label": "A", "text": "a permanent loss of all fat cells" },
+      { "label": "B", "text": "identical hunger levels regardless of body history" },
+      { "label": "C", "text": "weaker appetites as their fat cells shrink" },
+      { "label": "D", "text": "complete control over their preferred body weight" },
+      { "label": "E", "text": "strong biological signals encouraging them to eat" }
+    ],
+    "correct_label": "E",
+    "korean_explanation": "지방 세포가 설정 수준보다 줄어들면 뇌에 더 먹으라는 신호를 보내며, 지방 세포 수와 설정점이 높을수록 그 신호가 강할 수 있다. 따라서 다이어트 중 강한 생물학적 식욕 신호와 싸우게 된다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "36",
+    "source_number": "36",
+    "title": "Blank Inference 36",
+    "passage": "The slogan “less is more” praises simplicity over complication, and modern product design has repeatedly followed that principle. Consider how large radios with many physical controls gradually evolved into compact phones. As manufacturers removed parts judged unnecessary, devices became smaller and visually cleaner. Yet the old functions did not always vanish; many were relocated into nested folders or menus marked by a few dots. Users gained portability but lost the immediate visibility of dedicated buttons. This history reminds us that __________. Reducing an object's surface complexity may improve elegance while making some actions harder to discover or perform directly.",
+    "blank_answer": "simplification can hide functions as well as clutter",
+    "choices": [
+      { "label": "A", "text": "simplification can hide functions as well as clutter" },
+      { "label": "B", "text": "smaller devices always provide fewer useful functions" },
+      { "label": "C", "text": "physical buttons make every product unnecessarily complex" },
+      { "label": "D", "text": "old radios were easier to carry than phones" },
+      { "label": "E", "text": "visual elegance guarantees effortless operation" }
+    ],
+    "correct_label": "A",
+    "korean_explanation": "기기는 작고 단순해졌지만 물리 버튼의 기능이 여러 단계의 메뉴 속으로 숨었다. 단순화는 불필요한 요소뿐 아니라 기능의 가시성과 접근성도 줄일 수 있다는 의미이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "37",
+    "source_number": "37",
+    "title": "Blank Inference 37",
+    "passage": "Before synthetic materials became widespread, daily life produced considerably less lasting waste. Plastic expanded rapidly through wartime use and later flooded consumer markets, where it came to represent comfort and modern prosperity. Environmental damage eventually became impossible to ignore, helping inspire public concern and organized activism. The industry responded by promoting recycling as the main answer. Its campaigns emphasized whether ordinary people correctly sorted and discarded products rather than how much plastic companies continued to manufacture. In this way, corporate messaging attempted to __________. Pollution was framed as the result of careless personal behavior, while the decisions of producers received far less attention.",
+    "blank_answer": "shift responsibility from producers to individual consumers",
+    "choices": [
+      { "label": "A", "text": "reduce the total amount of plastic manufactured" },
+      { "label": "B", "text": "shift responsibility from producers to individual consumers" },
+      { "label": "C", "text": "admit that recycling could never be useful" },
+      { "label": "D", "text": "return society to preindustrial living conditions" },
+      { "label": "E", "text": "finance environmental campaigns against plastic companies" }
+    ],
+    "correct_label": "B",
+    "korean_explanation": "플라스틱 산업은 재활용 캠페인을 통해 오염의 책임을 대량 생산 기업보다 분리배출을 하는 소비자 개인에게 돌리려 했다. 생산자에서 소비자로 책임을 전가했다는 표현이 적절하다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "38",
+    "source_number": "38",
+    "title": "Blank Inference 38",
+    "passage": "According to Kuhn, researchers never observe the world from a completely neutral position. Their questions, instruments, methods, and interpretations belong to a shared paradigm—a connected set of assumptions about what exists and how it should be studied. Even a precise image through a microscope is meaningless without prior ideas about the device and the object under examination. For this reason, a scientific revolution is not merely the replacement of a slightly inaccurate picture with a more accurate version of the same picture. Rather, __________. After adopting a new paradigm, scientists notice and organize phenomena in ways that were unavailable within the previous one.",
+    "blank_answer": "science advances by changing its framework of perception",
+    "choices": [
+      { "label": "A", "text": "scientists gradually eliminate every theoretical assumption" },
+      { "label": "B", "text": "better instruments always preserve earlier interpretations" },
+      { "label": "C", "text": "science advances by changing its framework of perception" },
+      { "label": "D", "text": "measurements become meaningful without background knowledge" },
+      { "label": "E", "text": "new paradigms merely add details to old ones" }
+    ],
+    "correct_label": "C",
+    "korean_explanation": "Kuhn에 따르면 관찰과 측정은 특정 패러다임 안에서 의미를 얻는다. 과학의 큰 진보는 같은 관점의 정확도를 높이는 것이 아니라 세상을 보는 틀 자체를 바꾸는 것이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "39",
+    "source_number": "39",
+    "title": "Blank Inference 39",
+    "passage": "A winter greenhouse can look disastrous at sunrise after a night below freezing. The covers are stiff with ice, and beneath them the leaves appear hard, pale, and lifeless. A visitor seeing only this moment might conclude that cold-season farming is absurd. Several hours later, sunlight raises the temperature inside the structure above freezing. The same beds then display rows of strong leaves in green, red, yellow, and deep purple, bright against the soil. The dramatic contrast demonstrates that __________. What seems ruined at dawn can recover quickly and resemble spring once protected plants are warmed.",
+    "blank_answer": "temporary freezing does not mean the crops are dead",
+    "choices": [
+      { "label": "A", "text": "winter vegetables grow best without protective covers" },
+      { "label": "B", "text": "sunlight permanently damages frozen greenhouse leaves" },
+      { "label": "C", "text": "all crops remain actively growing below zero" },
+      { "label": "D", "text": "temporary freezing does not mean the crops are dead" },
+      { "label": "E", "text": "greenhouses cannot support colorful winter harvests" }
+    ],
+    "correct_label": "D",
+    "korean_explanation": "새벽에는 작물이 얼어 죽은 듯 보이지만 햇빛으로 온실이 따뜻해지면 건강한 잎이 다시 드러난다. 일시적으로 언 모습이 작물의 죽음을 뜻하지 않는다는 대조가 핵심이다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "40",
+    "source_number": "40",
+    "title": "Blank Inference 40",
+    "passage": "Adults often say that children should become independent, yet the environments around them make independence difficult. Safe walking or cycling routes are limited, young people may be unwelcome in commercial spaces, and tightly scheduled activities require parents to provide transportation and supervision. Financial support for families matters, but policy alone cannot solve this contradiction. Children also need places where they can move, meet others, and handle small risks while adults remain nearby rather than constantly directing them. To make lighter supervision realistic, __________. Independence develops not only from parenting choices but also from the physical and cultural setting in which families live.",
+    "blank_answer": "communities must redesign public spaces and social expectations",
+    "choices": [
+      { "label": "A", "text": "parents should eliminate all supervision immediately" },
+      { "label": "B", "text": "children must avoid public places until adulthood" },
+      { "label": "C", "text": "families should schedule more organized activities" },
+      { "label": "D", "text": "economic assistance should replace physical safety measures" },
+      { "label": "E", "text": "communities must redesign public spaces and social expectations" }
+    ],
+    "correct_label": "E",
+    "korean_explanation": "아이의 독립성을 기르려면 부모의 태도만 바꿀 것이 아니라 아이가 가벼운 감독 아래 자유롭게 움직일 수 있도록 공공 공간과 아이를 대하는 문화도 함께 바뀌어야 한다.",
+    "difficulty": "normal"
+  },
+  {
+    "id": "41-42",
+    "source_number": "41-42",
+    "title": "Blank Inference 41-42",
+    "passage": "Patience has often been treated as a passive virtue demanded from people with little power. Those denied opportunity were told to wait quietly for future improvement, while a modest employee who never announces achievements could remain overlooked. In such examples, patience means accepting one's position. Yet a culture organized around speed changes its value. When everyone is pushed to hurry, deliberately allowing meaningful work to take the time it needs becomes a source of strength. The ability to resist constant urgency helps people focus, act carefully, and enjoy the activity itself. Thus, __________ rather than mere surrender to delay.",
+    "blank_answer": "patience can become an active form of control",
+    "choices": [
+      { "label": "A", "text": "patience can become an active form of control" },
+      { "label": "B", "text": "waiting quietly always leads to social advancement" },
+      { "label": "C", "text": "modern life has made patience completely unnecessary" },
+      { "label": "D", "text": "speed is the only path to meaningful achievement" },
+      { "label": "E", "text": "patient people should postpone all present satisfaction" }
+    ],
+    "correct_label": "A",
+    "korean_explanation": "과거의 인내는 힘없는 사람이 처지를 받아들이는 수동성으로 여겨졌지만, 속도를 강요하는 현대 사회에서는 서두름을 거부하고 중요한 일에 집중하게 하는 능동적 힘이 될 수 있다.",
+    "difficulty": "normal"
+  }
+]
